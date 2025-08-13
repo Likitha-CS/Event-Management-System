@@ -1,0 +1,4 @@
+console.log("Event Management System loaded.");
+/**
+ * 
+ */

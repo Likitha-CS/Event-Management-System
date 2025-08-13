@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Event Management System</h1>
+
+    <h2>Add Event</h2>
+    <form action="EventServlet" method="post">
+        <input type="hidden" name="action" value="addEvent">
+        <label>Event Name:</label>
+        <input type="text" name="eventName" required>
+        <label>Date:</label>
+        <input type="date" name="eventDate" required>
+        <label>Location:</label>
+        <input type="text" name="eventLocation" required>
+        <button type="submit">Add Event</button>
+    </form>
+
+    
+</body>
+</html>
